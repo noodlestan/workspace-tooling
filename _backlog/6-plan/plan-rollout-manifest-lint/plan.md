@@ -18,7 +18,7 @@
 
 ::READ `$DOMAINS/plans/structures/plan.art` (Structure)
 
-::READ `$WORKSPACE/checkouts/ops/knowledge/design/manifest-policy.md`
+::READ `$WORKSPACE/checkouts/ops/knowledge/design/npm-manifests.md`
 
 ::READ `$WORKSPACE/checkouts/ops/knowledge/package-inventory.md`
 

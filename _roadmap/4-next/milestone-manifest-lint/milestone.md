@@ -18,7 +18,7 @@
 
 ::READ `$DOMAINS/milestones/structures/milestone.art` (Structure) — Defines the milestone structure and nested types.
 
-::READ `$WORKSPACE/checkouts/ops/knowledge/design/manifest-policy.md`
+::READ `$WORKSPACE/checkouts/ops/knowledge/design/npm-manifests.md`
 
 ::READ `$WORKSPACE/checkouts/ops/knowledge/package-inventory.md`
 
@@ -30,7 +30,7 @@
 
 **Upstream:**
 
-- Policy: `$WORKSPACE/checkouts/ops/knowledge/design/manifest-policy.md`
+- Policy: `$WORKSPACE/checkouts/ops/knowledge/design/npm-manifests.md`
 - npm-package-json-lint: https://npmpackagejsonlint.org/docs/api
 
 **Scope:**
