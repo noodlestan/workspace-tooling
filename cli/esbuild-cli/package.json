@@ -1,7 +1,7 @@
 {
   "name": "@noodlestan/esbuild",
   "version": "0.1.1",
-  "description": "esbuild build/watch wrapper for Noodlestan packages",
+  "description": "Opinionated esbuild wrapper with a fixed config contract. Provides `esbuild-cli` (build) and `esbuild-cli-watch` (watch) bins and opt-in plugins: `postBuildPlugin` and `copyStaticFilesPlugin`.",
   "keywords": [
     "cli",
     "esbuild",

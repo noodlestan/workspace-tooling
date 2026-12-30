@@ -1,7 +1,7 @@
 {
   "name": "@noodlestan/eslint-config",
   "version": "0.0.9",
-  "description": "Noodlestan's opinionated style guide configuration (ESLint + Prettier).",
+  "description": "Shared ESLint + Prettier configuration consumed by every project repo.",
   "keywords": [
     "eslint",
     "linting",

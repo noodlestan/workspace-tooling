@@ -1,7 +1,7 @@
 {
   "name": "@noodlestan/prettier-config-astro",
   "version": "0.1.1",
-  "description": "Noodlestan's Prettier formatting configuration with Astro support.",
+  "description": "Shared Prettier configuration consumed by every Astro project repo.",
   "keywords": [
     "prettier",
     "astro",

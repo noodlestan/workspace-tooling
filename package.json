@@ -1,7 +1,7 @@
 {
   "name": "noodlestan/workspace-tooling",
   "version": "0.0.11",
-  "description": "Esbuild CLI wrapper, ESLint config, and base TypeScript configs.",
+  "description": "Monorepo containing build tools and configs for Noodlestan workspaces and their backlogs.",
   "keywords": [
     "tooling",
     "configs"
@@ -54,7 +54,7 @@
     "esbuild-plugin-file-path-extensions": "2.1.4"
   },
   "devDependencies": {
-    "@noodlestan/conventions-typescript": "0.1.0",
+    "@noodlestan/conventions-typescript": "0.2.0",
     "@noodlestan/conventions-unit-tests": "0.1.0",
     "@noodlestan/eslint-config": "0.0.9",
     "@noodlestan/prettier-config": "0.1.1",
