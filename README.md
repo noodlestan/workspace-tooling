@@ -46,6 +46,7 @@ Install dependencies with `npm install`.
 - `npm run turbo lint` - Check formatting (Prettier + ESLint) in all packages.
 - `npm run turbo lint:fix` - Fix formatting issues (Prettier + ESLint) in all packages.
 - `npm run ci` - Full build.
+- `npm run peer:check` - Enforce Noodlestan Commons conventions.
 
 Pre-commit hooks (via [Lefthook](https://evilmartians.com/chronicles/lefthook-knock-your-teams-code-back-into-shape)) run the repo's `ci` on every package.
 
